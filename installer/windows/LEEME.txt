@@ -1,0 +1,24 @@
+pipoTempoIA para Windows (64 bits)
+===================================
+
+Necesita Windows 10 u 11 y un procesador con AVX2 (Intel de 2013 o posterior, AMD de 2015 o posterior).
+
+AVISO: esta versión se compiló desde un Mac y todavía no se ha probado en un Windows real.
+
+Versión portable
+----------------
+- Programa: abre Standalone\pipoTempoIA.exe. No separes de él onnxruntime.dll ni beat_this.onnx.
+- Plugin VST3: copia la carpeta VST3\pipoTempoIA.vst3 entera a
+  C:\Program Files\Common Files\VST3\ y vuelve a buscar plugins en tu DAW.
+
+Si falla la detección con IA
+----------------------------
+ONNX Runtime necesita «Microsoft Visual C++ Redistributable 2015-2022 (x64)».
+La mayoría de los equipos ya lo tienen. Si no, descárgalo de Microsoft:
+https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+Windows puede avisar de que el programa es de un editor desconocido: no está firmado.
+
+La letra de las canciones usa un modelo aparte (unos 550 MB) que se descarga desde el propio programa.
+
+Los avisos de licencia están en la carpeta Licencias.

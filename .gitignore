@@ -1,0 +1,10 @@
+build*/
+.DS_Store
+*.wav
+CMakeUserPresets.json
+canciones/
+escuchar/
+*.onnx
+escuchar/
+dist/
+PLAN.md

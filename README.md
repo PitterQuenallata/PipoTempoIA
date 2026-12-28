@@ -2,7 +2,13 @@
 
 Lleva una canción con tempo variable a una rejilla fija al BPM elegido, sin cambiar el tono.
 Librería `core/` (C++20, sin JUCE), CLI y pruebas, con detector de beats clásico y de IA. En `app/`, aplicación
-independiente y plugins AU/VST3 (JUCE 8). Ver `PLAN.md`.
+independiente y plugins AU/VST3 (JUCE 8).
+
+**Descargas:** en [Releases](https://github.com/PitterQuenallata/PipoTempoIA/releases). Versión preliminar: la de
+Windows aún no se ha probado en un equipo real.
+
+**Licencia:** PolyForm Noncommercial 1.0.0 (`LICENSE.md`): se puede usar, modificar y compartir sin fines comerciales.
+Las dependencias tienen las suyas (`THIRD_PARTY.md`).
 
 ## Compilar y probar
 
@@ -148,7 +154,7 @@ resolver la licencia de JUCE (`THIRD_PARTY.md`).
 Comprobaciones auxiliares: `build-app/app/tests/pipo_app_snapshots <carpeta>` dibuja la ventana en PNG;
 `pipo_host_check <plugin> <cancion.wav> <ai|dsp>` carga un plugin compilado y comprueba con qué motor analiza.
 
-Windows/MSVC: el código está pensado para ser portable, pero no se ha compilado ni probado allí.
+Windows: compilado con clang-cl desde macOS; sin probar todavía en un equipo real ni con Visual Studio.
 
 ## Uso de la línea de órdenes
 
