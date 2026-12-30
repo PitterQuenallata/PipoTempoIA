@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Instalador de Mac. Lo usa scripts/package-macos.sh, que sustituye @VERSION@. -->
+<installer-gui-script minSpecVersion="2">
+  <title>pipoTempoIA @VERSION@</title>
+  <options customize="always" require-scripts="false" hostArchitectures="arm64"/>
+  <domains enable_localSystem="true" enable_currentUserHome="false" enable_anywhere="false"/>
+  <volume-check>
+    <allowed-os-versions><os-version min="13.4"/></allowed-os-versions>
+  </volume-check>
+  <choices-outline>
+    <line choice="app"/>
+    <line choice="au"/>
+    <line choice="vst3"/>
+  </choices-outline>
+  <choice id="app" title="Programa" description="La aplicación independiente, en Aplicaciones.">
+    <pkg-ref id="com.blakor.pipotempoia.pkg.app"/>
+  </choice>
+  <choice id="au" title="Plugin AU" description="Para Logic Pro y GarageBand.">
+    <pkg-ref id="com.blakor.pipotempoia.pkg.au"/>
+  </choice>
+  <choice id="vst3" title="Plugin VST3" description="Para Ableton Live, Cubase, Reaper, FL Studio y otros.">
+    <pkg-ref id="com.blakor.pipotempoia.pkg.vst3"/>
+  </choice>
+  <pkg-ref id="com.blakor.pipotempoia.pkg.app" version="@VERSION@">app.pkg</pkg-ref>
+  <pkg-ref id="com.blakor.pipotempoia.pkg.au" version="@VERSION@">au.pkg</pkg-ref>
+  <pkg-ref id="com.blakor.pipotempoia.pkg.vst3" version="@VERSION@">vst3.pkg</pkg-ref>
+</installer-gui-script>

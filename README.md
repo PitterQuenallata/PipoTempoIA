@@ -46,6 +46,9 @@ cp -R $A/VST3/pipoTempoIA.vst3 ~/Library/Audio/Plug-Ins/VST3/
 auval -v aufx Ptia Blkr
 ```
 
+Para repartirlo, `scripts/package-macos.sh` deja en `dist/macos/` un DMG con el instalador (PKG) de la app y los
+plugins. No está firmado con un certificado de Apple.
+
 Es un efecto estéreo que trabaja con archivos: deja pasar el audio de la pista salvo mientras se escucha la vista
 previa. Se abre una canción, se elige el BPM, se pulsa **Procesar** y el resultado se arrastra a una pista.
 

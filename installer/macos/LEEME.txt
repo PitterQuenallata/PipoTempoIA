@@ -3,12 +3,18 @@ pipoTempoIA para Mac
 
 Necesita un Mac con Apple Silicon (M1 o posterior) y macOS 13.4 o posterior.
 
-- Programa: arrastra pipoTempoIA.app a Aplicaciones.
-- Plugin para Logic y GarageBand: copia pipoTempoIA.component a ~/Library/Audio/Plug-Ins/Components/
-- Plugin para otros DAW: copia pipoTempoIA.vst3 a ~/Library/Audio/Plug-Ins/VST3/
+Abre «Instalar pipoTempoIA.pkg» y sigue los pasos. Puedes elegir qué instalar:
 
-La app no está firmada con un certificado de Apple. La primera vez macOS la bloqueará: ve a
+- Programa: en Aplicaciones.
+- Plugin AU (Logic y GarageBand): en /Library/Audio/Plug-Ins/Components/
+- Plugin VST3 (otros DAW): en /Library/Audio/Plug-Ins/VST3/
+
+Si antes copiaste los plugins a mano en ~/Library/Audio/Plug-Ins/, borra esas copias para no tenerlos repetidos.
+
+El instalador no está firmado con un certificado de Apple. La primera vez macOS lo bloqueará: ve a
 Ajustes del Sistema > Privacidad y seguridad y pulsa «Abrir igualmente».
+
+Para desinstalar, borra pipoTempoIA de esas tres carpetas.
 
 La letra de las canciones usa un modelo aparte (unos 550 MB) que se descarga desde el propio programa.
 
