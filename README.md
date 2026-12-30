@@ -4,8 +4,21 @@ Lleva una canción con tempo variable a una rejilla fija al BPM elegido, sin cam
 Librería `core/` (C++20, sin JUCE), CLI y pruebas, con detector de beats clásico y de IA. En `app/`, aplicación
 independiente y plugins AU/VST3 (JUCE 8).
 
-**Descargas:** en [Releases](https://github.com/PitterQuenallata/PipoTempoIA/releases). Versión preliminar: la de
-Windows aún no se ha probado en un equipo real.
+## Descargar e instalar
+
+En [Releases](https://github.com/PitterQuenallata/PipoTempoIA/releases). Versión preliminar: la de Windows aún no se
+ha probado en un equipo real.
+
+| Sistema | Archivo | Incluye |
+|---|---|---|
+| Mac Apple Silicon, macOS 13.4 o posterior | `pipoTempoIA-<versión>-macos-arm64.dmg` | App, AU y VST3 |
+| Windows 10/11 de 64 bits con AVX2 | `pipoTempoIA-Setup-<versión>-x64.exe` | App y VST3 |
+
+- **Mac:** abre el DMG y luego «Instalar pipoTempoIA.pkg»; se puede elegir qué instalar. No está firmado con un
+  certificado de Apple: la primera vez, *Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente*.
+- **Windows:** abre el instalador; si aparece «editor desconocido», *Más información → Ejecutar de todas formas*.
+  También hay un zip portable. La detección con IA necesita
+  [Visual C++ Redistributable x64](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
 **Licencia:** PolyForm Noncommercial 1.0.0 (`LICENSE.md`): se puede usar, modificar y compartir sin fines comerciales.
 Las dependencias tienen las suyas (`THIRD_PARTY.md`).
