@@ -16,6 +16,12 @@ ha probado en un equipo real.
 
 - **Mac:** abre el DMG y luego «Instalar pipoTempoIA.pkg»; se puede elegir qué instalar. No está firmado con un
   certificado de Apple: la primera vez, *Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente*.
+
+  Otra forma, normalmente sin ese aviso: descargarlo desde Terminal y abrir después el PKG.
+
+  ```sh
+  curl -fL -o ~/Downloads/pipoTempoIA.dmg https://github.com/PitterQuenallata/PipoTempoIA/releases/download/v0.1.0/pipoTempoIA-0.1.0-macos-arm64.dmg && open ~/Downloads/pipoTempoIA.dmg
+  ```
 - **Windows:** abre el instalador; si aparece «editor desconocido», *Más información → Ejecutar de todas formas*.
   También hay un zip portable. La detección con IA necesita
   [Visual C++ Redistributable x64](https://aka.ms/vs/17/release/vc_redist.x64.exe).
